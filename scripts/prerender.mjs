@@ -19,6 +19,9 @@ const routes = [
   '/dk-agents',
   '/about',
   '/contact',
+  '/mentions-legales',
+  '/privacy',
+  '/terms',
 ];
 
 const MIME = {
