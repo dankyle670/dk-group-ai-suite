@@ -27,7 +27,8 @@
     "getInTouchBlurb": "Prêt à transformer votre activité grâce à l’IA ?",
     "contactUs": "Nous contacter",
     "privacyPolicy": "Politique de confidentialité",
-    "termsOfService": "Conditions d’utilisation",
+    "termsOfService": "CGV",
+    "legalNotice": "Mentions légales",
     "allRightsReserved": "Tous droits réservés."
   },
   "solutions": {
@@ -171,6 +172,236 @@
     }
   },
   "pages": {
+    "legal": {
+      "lastUpdated": "Dernière mise à jour :",
+      "updatedDate": "15 décembre 2026",
+      "mentions": {
+        "title": "Mentions légales",
+        "metaDescription": "Mentions légales du site dkgroupdigital.fr : éditeur, hébergeur, propriété intellectuelle.",
+        "sections": [
+          {
+            "title": "Éditeur du site",
+            "paragraphs": [
+              "Le site dkgroupdigital.fr est édité par Jean Daniel Komoe, entrepreneur individuel (EI), exerçant sous le nom commercial « DK Group ».",
+              "Statut : micro-entreprise (entreprise individuelle)\nSIRET : 990 889 974 00012\nAdresse : Paris 13e (75013), France [ADRESSE POSTALE COMPLÈTE À COMPLÉTER]\nEmail : danielkomoe78@gmail.com",
+              "TVA non applicable, article 293 B du Code général des impôts."
+            ]
+          },
+          {
+            "title": "Directeur de la publication",
+            "paragraphs": [
+              "Jean Daniel Komoe, en qualité d'entrepreneur individuel."
+            ]
+          },
+          {
+            "title": "Hébergement",
+            "paragraphs": [
+              "Le site est hébergé par : Netlify, Inc., 101 2nd Street, San Francisco, CA 94105, États-Unis — www.netlify.com"
+            ]
+          },
+          {
+            "title": "Propriété intellectuelle",
+            "paragraphs": [
+              "L'ensemble des contenus présents sur ce site (textes, logo, visuels, vidéos, code) est la propriété exclusive de DK Group ou de ses partenaires, sauf mention contraire. Toute reproduction, représentation ou diffusion, totale ou partielle, sans autorisation écrite préalable est interdite (articles L.335-2 et suivants du Code de la propriété intellectuelle)."
+            ]
+          },
+          {
+            "title": "Données personnelles",
+            "paragraphs": [
+              "Les informations relatives à la collecte et au traitement de vos données personnelles sont détaillées dans notre Politique de confidentialité, accessible depuis le pied de page du site."
+            ]
+          },
+          {
+            "title": "Cookies",
+            "paragraphs": [
+              "Ce site n'utilise aucun cookie publicitaire ni outil de mesure d'audience. Seule votre préférence de langue est enregistrée dans le stockage local de votre navigateur, ce qui est strictement nécessaire au fonctionnement du site et ne requiert pas votre consentement."
+            ]
+          },
+          {
+            "title": "Responsabilité",
+            "paragraphs": [
+              "DK Group s'efforce de fournir des informations exactes et à jour, mais ne saurait être tenu responsable des erreurs, omissions ou de l'indisponibilité du site. Les liens vers des sites tiers n'engagent pas la responsabilité de DK Group."
+            ]
+          },
+          {
+            "title": "Droit applicable",
+            "paragraphs": [
+              "Les présentes mentions légales sont régies par le droit français."
+            ]
+          }
+        ]
+      },
+      "privacy": {
+        "title": "Politique de confidentialité",
+        "metaDescription": "Comment DK Group collecte, utilise et protège vos données personnelles (RGPD).",
+        "sections": [
+          {
+            "title": "Responsable du traitement",
+            "paragraphs": [
+              "Le responsable du traitement est Jean Daniel Komoe, entrepreneur individuel exerçant sous le nom « DK Group » (SIRET 990 889 974 00012), Paris 13e (75013), France [ADRESSE POSTALE COMPLÈTE À COMPLÉTER]. Contact : danielkomoe78@gmail.com."
+            ]
+          },
+          {
+            "title": "Données collectées",
+            "paragraphs": [
+              "Via le formulaire de contact : nom, adresse email, entreprise (facultatif), sujet de la demande et message.",
+              "Dans le cadre d'une relation commerciale : coordonnées professionnelles, informations de facturation et échanges liés au projet.",
+              "Nous ne collectons aucune donnée sensible et n'utilisons aucun outil de suivi publicitaire ou de mesure d'audience."
+            ]
+          },
+          {
+            "title": "Finalités et bases légales",
+            "paragraphs": [
+              "• Répondre à vos demandes de contact et de devis — base légale : mesures précontractuelles prises à votre demande (art. 6.1.b RGPD).\n• Exécuter et facturer les prestations — base légale : exécution du contrat et obligations légales (art. 6.1.b et 6.1.c RGPD).\n• Assurer la sécurité du site et lutter contre le spam — base légale : intérêt légitime (art. 6.1.f RGPD)."
+            ]
+          },
+          {
+            "title": "Destinataires et sous-traitants",
+            "paragraphs": [
+              "Vos données sont destinées uniquement à DK Group. Elles ne sont jamais vendues ni louées.",
+              "Elles peuvent être traitées par nos sous-traitants techniques : Netlify, Inc. (hébergement du site et réception des formulaires) et Google (messagerie Gmail). Ces prestataires peuvent stocker des données aux États-Unis ; ces transferts sont encadrés par le Data Privacy Framework UE–États-Unis et/ou les clauses contractuelles types de la Commission européenne."
+            ]
+          },
+          {
+            "title": "Durée de conservation",
+            "paragraphs": [
+              "• Demandes de contact sans suite : 3 ans à compter du dernier échange.\n• Données clients : durée de la relation commerciale, puis 3 ans.\n• Factures et pièces comptables : 10 ans (obligation légale, art. L.123-22 du Code de commerce)."
+            ]
+          },
+          {
+            "title": "Vos droits",
+            "paragraphs": [
+              "Conformément au RGPD et à la loi Informatique et Libertés, vous disposez d'un droit d'accès, de rectification, d'effacement, de limitation, d'opposition et de portabilité de vos données, ainsi que du droit de définir des directives relatives à leur sort après votre décès.",
+              "Pour exercer ces droits, écrivez à danielkomoe78@gmail.com. Une réponse vous sera apportée dans un délai d'un mois.",
+              "Si vous estimez que vos droits ne sont pas respectés, vous pouvez introduire une réclamation auprès de la CNIL (www.cnil.fr)."
+            ]
+          },
+          {
+            "title": "Cookies et stockage local",
+            "paragraphs": [
+              "Le site n'utilise aucun cookie publicitaire ni de mesure d'audience. Seule votre préférence de langue est conservée dans le stockage local de votre navigateur (clé « dkgroup_lang »). Vous pouvez la supprimer à tout moment via les paramètres de votre navigateur."
+            ]
+          },
+          {
+            "title": "Sécurité",
+            "paragraphs": [
+              "Le site est servi exclusivement en HTTPS et l'accès aux données est limité au seul responsable du traitement."
+            ]
+          },
+          {
+            "title": "Modifications",
+            "paragraphs": [
+              "Cette politique peut être mise à jour. La date de dernière mise à jour figure en haut de cette page."
+            ]
+          }
+        ]
+      },
+      "terms": {
+        "title": "Conditions générales de vente",
+        "metaDescription": "Conditions générales de vente des prestations DK Group : IA, développement web et mobile, data et design.",
+        "sections": [
+          {
+            "title": "1. Objet et champ d'application",
+            "paragraphs": [
+              "Les présentes conditions générales de vente (CGV) régissent les prestations de services réalisées par Jean Daniel Komoe, entrepreneur individuel exerçant sous le nom « DK Group » (SIRET 990 889 974 00012), ci-après « le Prestataire », pour le compte de clients professionnels (entreprises, micro-entreprises, indépendants, associations), ci-après « le Client ».",
+              "Les prestations comprennent notamment : solutions d'intelligence artificielle et agents IA, développement web et mobile, solutions data, design et accompagnement à la transformation digitale.",
+              "Toute commande implique l'acceptation sans réserve des présentes CGV, qui prévalent sur tout autre document du Client, sauf accord écrit contraire."
+            ]
+          },
+          {
+            "title": "2. Devis et commande",
+            "paragraphs": [
+              "Chaque prestation fait l'objet d'un devis détaillé, valable [30] jours. La commande est ferme dès réception du devis daté, signé et portant la mention « Bon pour accord », accompagné de l'acompte prévu à l'article 4."
+            ]
+          },
+          {
+            "title": "3. Prix",
+            "paragraphs": [
+              "Les prix sont exprimés en euros. TVA non applicable, article 293 B du Code général des impôts.",
+              "Les tarifs affichés sur le site sont indicatifs ; seul le devis accepté fait foi."
+            ]
+          },
+          {
+            "title": "4. Modalités de paiement",
+            "paragraphs": [
+              "Sauf mention contraire sur le devis : un acompte de [30] % est dû à la commande, le solde à la livraison. Les factures sont payables à [30] jours à compter de leur date d'émission, par virement bancaire.",
+              "Aucun escompte n'est accordé en cas de paiement anticipé."
+            ]
+          },
+          {
+            "title": "5. Retard de paiement",
+            "paragraphs": [
+              "Tout retard de paiement entraîne de plein droit, sans rappel préalable : des pénalités de retard égales à trois fois le taux d'intérêt légal en vigueur, ainsi qu'une indemnité forfaitaire pour frais de recouvrement de 40 € (articles L.441-10 et D.441-5 du Code de commerce).",
+              "Le Prestataire se réserve le droit de suspendre l'exécution des prestations jusqu'au complet paiement."
+            ]
+          },
+          {
+            "title": "6. Exécution et délais",
+            "paragraphs": [
+              "Les délais indiqués dans le devis sont donnés à titre indicatif. Le Client s'engage à fournir dans les temps les contenus, accès et informations nécessaires ; tout retard de sa part décale d'autant le planning.",
+              "Toute demande sortant du périmètre du devis fera l'objet d'un devis complémentaire."
+            ]
+          },
+          {
+            "title": "7. Recette et livraison",
+            "paragraphs": [
+              "À la livraison, le Client dispose de [8] jours ouvrés pour signaler par écrit toute non-conformité au devis. Passé ce délai, ou en cas de mise en production par le Client, la prestation est réputée acceptée."
+            ]
+          },
+          {
+            "title": "8. Propriété intellectuelle",
+            "paragraphs": [
+              "Les droits patrimoniaux sur les livrables spécifiquement créés pour le Client lui sont cédés à compter du paiement intégral du prix, pour le monde entier et la durée légale de protection.",
+              "Le Prestataire conserve la propriété de ses outils, bibliothèques, méthodes et composants préexistants ou génériques, dont il concède au Client un droit d'utilisation non exclusif. Les composants open source restent soumis à leur propre licence.",
+              "Sauf refus écrit du Client, le Prestataire peut mentionner la réalisation à titre de référence commerciale."
+            ]
+          },
+          {
+            "title": "9. Obligations et responsabilité",
+            "paragraphs": [
+              "Le Prestataire est tenu à une obligation de moyens. Sa responsabilité ne peut être engagée qu'en cas de faute prouvée et est limitée au montant hors taxes effectivement payé par le Client au titre de la prestation concernée. Le Prestataire ne saurait être tenu responsable des dommages indirects (perte de chiffre d'affaires, de données, d'image, etc.).",
+              "Les résultats produits par des systèmes d'intelligence artificielle peuvent comporter des erreurs ; il appartient au Client de les vérifier avant toute utilisation engageant sa responsabilité."
+            ]
+          },
+          {
+            "title": "10. Confidentialité",
+            "paragraphs": [
+              "Chaque partie s'engage à garder confidentielles les informations de l'autre partie dont elle a connaissance dans le cadre de la prestation, pendant toute sa durée et [2] ans après son terme."
+            ]
+          },
+          {
+            "title": "11. Données personnelles",
+            "paragraphs": [
+              "Lorsque le Prestataire traite des données personnelles pour le compte du Client, il agit en qualité de sous-traitant au sens de l'article 28 du RGPD ; les modalités sont précisées dans le devis ou un accord dédié. Le traitement des données du Client lui-même est décrit dans la Politique de confidentialité."
+            ]
+          },
+          {
+            "title": "12. Résiliation",
+            "paragraphs": [
+              "En cas de manquement grave de l'une des parties non corrigé dans les 15 jours suivant une mise en demeure par écrit, l'autre partie peut résilier la commande. Les travaux réalisés jusqu'à la résiliation restent dus et l'acompte reste acquis au Prestataire."
+            ]
+          },
+          {
+            "title": "13. Force majeure",
+            "paragraphs": [
+              "Aucune partie ne pourra être tenue responsable d'un manquement résultant d'un cas de force majeure au sens de l'article 1218 du Code civil."
+            ]
+          },
+          {
+            "title": "14. Droit applicable et litiges",
+            "paragraphs": [
+              "Les présentes CGV sont soumises au droit français. En cas de litige, les parties rechercheront une solution amiable avant toute action. À défaut, compétence exclusive est attribuée aux tribunaux de Paris."
+            ]
+          },
+          {
+            "title": "Utilisation du site",
+            "paragraphs": [
+              "L'accès au site dkgroupdigital.fr est libre et gratuit. Les informations qui y figurent sont fournies à titre indicatif et ne constituent pas une offre contractuelle. Pour le reste, voir les Mentions légales."
+            ]
+          }
+        ]
+      }
+    },
     "notFound": {
       "message": "Oups ! Page introuvable",
       "backHome": "Retour à l’accueil"
@@ -195,6 +426,7 @@
         "topicPlaceholder": "Comment pouvons-nous vous aider ?",
         "message": "Message",
         "messagePlaceholder": "Décrivez votre projet…",
+        "privacyNotice": "Les informations saisies sont utilisées uniquement pour répondre à votre demande. Pour en savoir plus et exercer vos droits, consultez notre",
         "send": "Envoyer",
         "sending": "Envoi…"
       },

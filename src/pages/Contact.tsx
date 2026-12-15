@@ -9,6 +9,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { useToast } from "@/hooks/use-toast";
 import { Mail, MapPin, Phone, Send } from "lucide-react";
 import { useTranslation } from "react-i18next";
+import { Link } from "react-router-dom";
 
 const SUPPORT_EMAIL = "danielkomoe78@gmail.com";
 const NETLIFY_EMAIL_SUBJECT = "New lead from %{formName} (%{submissionId})";
@@ -178,6 +179,13 @@ const Contact = () => {
                 {isSubmitting ? t("pages.contact.form.sending") : t("pages.contact.form.send")}
                 <Send className="w-4 h-4" />
               </Button>
+              <p className="mt-4 text-xs text-muted-foreground leading-relaxed">
+                {t("pages.contact.form.privacyNotice")}{" "}
+                <Link to="/privacy" className="underline hover:text-foreground">
+                  {t("footer.privacyPolicy")}
+                </Link>
+                .
+              </p>
             </form>
           </motion.div>
         </div>

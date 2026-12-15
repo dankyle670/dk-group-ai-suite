@@ -24,6 +24,7 @@ export const Footer = () => {
       { name: t("nav.contact"), path: "/contact" },
     ],
     legal: [
+      { name: t("footer.legalNotice"), path: "/mentions-legales" },
       { name: t("footer.privacyPolicy"), path: "/privacy" },
       { name: t("footer.termsOfService"), path: "/terms" },
     ],

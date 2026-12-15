@@ -28,6 +28,7 @@
     "contactUs": "Contact Us",
     "privacyPolicy": "Privacy Policy",
     "termsOfService": "Terms of Service",
+    "legalNotice": "Legal Notice",
     "allRightsReserved": "All rights reserved."
   },
   "solutions": {
@@ -171,6 +172,236 @@
     }
   },
   "pages": {
+    "legal": {
+      "lastUpdated": "Last updated:",
+      "updatedDate": "December 15, 2026",
+      "mentions": {
+        "title": "Legal Notice",
+        "metaDescription": "Legal notice for dkgroupdigital.fr: publisher, hosting provider, intellectual property.",
+        "sections": [
+          {
+            "title": "Publisher",
+            "paragraphs": [
+              "The website dkgroupdigital.fr is published by Jean Daniel Komoe, sole trader (entrepreneur individuel, EI), trading as \"DK Group\".",
+              "Legal status: French micro-enterprise (sole proprietorship)\nSIRET: 990 889 974 00012\nAddress: Paris 13th arrondissement (75013), France [FULL POSTAL ADDRESS TO COMPLETE]\nEmail: danielkomoe78@gmail.com",
+              "VAT not applicable, article 293 B of the French General Tax Code."
+            ]
+          },
+          {
+            "title": "Publication director",
+            "paragraphs": [
+              "Jean Daniel Komoe, as sole trader."
+            ]
+          },
+          {
+            "title": "Hosting",
+            "paragraphs": [
+              "This website is hosted by: Netlify, Inc., 101 2nd Street, San Francisco, CA 94105, USA — www.netlify.com"
+            ]
+          },
+          {
+            "title": "Intellectual property",
+            "paragraphs": [
+              "All content on this website (text, logo, visuals, videos, code) is the exclusive property of DK Group or its partners unless otherwise stated. Any reproduction, representation or distribution, in whole or in part, without prior written permission is prohibited (articles L.335-2 et seq. of the French Intellectual Property Code)."
+            ]
+          },
+          {
+            "title": "Personal data",
+            "paragraphs": [
+              "Information about how your personal data is collected and processed is set out in our Privacy Policy, linked in the site footer."
+            ]
+          },
+          {
+            "title": "Cookies",
+            "paragraphs": [
+              "This website uses no advertising cookies and no analytics tools. Only your language preference is stored in your browser's local storage, which is strictly necessary for the site to work and does not require consent."
+            ]
+          },
+          {
+            "title": "Liability",
+            "paragraphs": [
+              "DK Group strives to provide accurate and up-to-date information but cannot be held liable for errors, omissions or unavailability of the site. Links to third-party websites are not DK Group's responsibility."
+            ]
+          },
+          {
+            "title": "Governing law",
+            "paragraphs": [
+              "This legal notice is governed by French law."
+            ]
+          }
+        ]
+      },
+      "privacy": {
+        "title": "Privacy Policy",
+        "metaDescription": "How DK Group collects, uses and protects your personal data (GDPR).",
+        "sections": [
+          {
+            "title": "Data controller",
+            "paragraphs": [
+              "The data controller is Jean Daniel Komoe, sole trader trading as \"DK Group\" (SIRET 990 889 974 00012), Paris 13th arrondissement (75013), France [FULL POSTAL ADDRESS TO COMPLETE]. Contact: danielkomoe78@gmail.com."
+            ]
+          },
+          {
+            "title": "Data we collect",
+            "paragraphs": [
+              "Through the contact form: name, email address, company (optional), request topic and message.",
+              "As part of a business relationship: professional contact details, billing information and project-related communications.",
+              "We do not collect sensitive data and do not use any advertising tracking or analytics tools."
+            ]
+          },
+          {
+            "title": "Purposes and legal bases",
+            "paragraphs": [
+              "• Answering your contact and quote requests — legal basis: pre-contractual steps taken at your request (Art. 6(1)(b) GDPR).\n• Performing and invoicing our services — legal basis: performance of a contract and legal obligations (Art. 6(1)(b) and 6(1)(c) GDPR).\n• Securing the site and preventing spam — legal basis: legitimate interest (Art. 6(1)(f) GDPR)."
+            ]
+          },
+          {
+            "title": "Recipients and processors",
+            "paragraphs": [
+              "Your data is intended solely for DK Group. It is never sold or rented.",
+              "It may be processed by our technical providers: Netlify, Inc. (website hosting and form handling) and Google (Gmail). These providers may store data in the United States; such transfers are covered by the EU–US Data Privacy Framework and/or the European Commission's Standard Contractual Clauses."
+            ]
+          },
+          {
+            "title": "Retention periods",
+            "paragraphs": [
+              "• Contact requests that do not lead to a contract: 3 years from the last exchange.\n• Client data: for the duration of the business relationship, then 3 years.\n• Invoices and accounting records: 10 years (legal requirement, art. L.123-22 of the French Commercial Code)."
+            ]
+          },
+          {
+            "title": "Your rights",
+            "paragraphs": [
+              "Under the GDPR and the French Data Protection Act, you have the right to access, rectify, erase, restrict, object to and port your data, and to set instructions regarding your data after your death.",
+              "To exercise these rights, email danielkomoe78@gmail.com. We will reply within one month.",
+              "If you believe your rights have not been respected, you may lodge a complaint with the CNIL (www.cnil.fr), the French data protection authority."
+            ]
+          },
+          {
+            "title": "Cookies and local storage",
+            "paragraphs": [
+              "This site uses no advertising or analytics cookies. Only your language preference is kept in your browser's local storage (key \"dkgroup_lang\"). You can delete it at any time in your browser settings."
+            ]
+          },
+          {
+            "title": "Security",
+            "paragraphs": [
+              "The site is served exclusively over HTTPS and access to data is restricted to the data controller."
+            ]
+          },
+          {
+            "title": "Changes",
+            "paragraphs": [
+              "This policy may be updated. The date of the latest update appears at the top of this page."
+            ]
+          }
+        ]
+      },
+      "terms": {
+        "title": "Terms of Service",
+        "metaDescription": "Terms and conditions of sale for DK Group services: AI, web and mobile development, data and design.",
+        "sections": [
+          {
+            "title": "1. Purpose and scope",
+            "paragraphs": [
+              "These general terms and conditions of sale (the \"Terms\") govern the services provided by Jean Daniel Komoe, sole trader trading as \"DK Group\" (SIRET 990 889 974 00012), hereinafter \"the Provider\", to business clients (companies, micro-enterprises, freelancers, associations), hereinafter \"the Client\".",
+              "Services include in particular: artificial intelligence solutions and AI agents, web and mobile development, data solutions, design and digital transformation support.",
+              "Any order implies full acceptance of these Terms, which prevail over any other document from the Client unless otherwise agreed in writing."
+            ]
+          },
+          {
+            "title": "2. Quotes and orders",
+            "paragraphs": [
+              "Each service is subject to a detailed quote, valid for [30] days. An order becomes binding upon receipt of the dated and signed quote marked \"Approved\" (« Bon pour accord »), together with the deposit set out in section 4."
+            ]
+          },
+          {
+            "title": "3. Prices",
+            "paragraphs": [
+              "Prices are stated in euros. VAT not applicable, article 293 B of the French General Tax Code.",
+              "Prices shown on the website are indicative; only the accepted quote is binding."
+            ]
+          },
+          {
+            "title": "4. Payment terms",
+            "paragraphs": [
+              "Unless otherwise stated in the quote: a [30]% deposit is due upon order and the balance upon delivery. Invoices are payable within [30] days of issue, by bank transfer.",
+              "No discount is granted for early payment."
+            ]
+          },
+          {
+            "title": "5. Late payment",
+            "paragraphs": [
+              "Any late payment automatically incurs, without prior notice: late-payment interest at three times the French statutory interest rate, plus a fixed recovery fee of €40 (articles L.441-10 and D.441-5 of the French Commercial Code).",
+              "The Provider reserves the right to suspend the services until full payment is received."
+            ]
+          },
+          {
+            "title": "6. Performance and timelines",
+            "paragraphs": [
+              "Timelines stated in the quote are indicative. The Client undertakes to provide the required content, access and information on time; any delay on the Client's side shifts the schedule accordingly.",
+              "Any request outside the scope of the quote will be subject to an additional quote."
+            ]
+          },
+          {
+            "title": "7. Acceptance and delivery",
+            "paragraphs": [
+              "Upon delivery, the Client has [8] business days to report in writing any non-conformity with the quote. After this period, or once the Client puts the deliverable into production, the service is deemed accepted."
+            ]
+          },
+          {
+            "title": "8. Intellectual property",
+            "paragraphs": [
+              "Economic rights to deliverables specifically created for the Client are assigned to the Client upon full payment of the price, worldwide and for the legal term of protection.",
+              "The Provider retains ownership of its pre-existing or generic tools, libraries, methods and components, and grants the Client a non-exclusive right to use them. Open-source components remain subject to their own licences.",
+              "Unless the Client objects in writing, the Provider may cite the project as a business reference."
+            ]
+          },
+          {
+            "title": "9. Obligations and liability",
+            "paragraphs": [
+              "The Provider is bound by an obligation of means (best efforts). Its liability may only be engaged for proven fault and is capped at the amount actually paid by the Client for the service concerned. The Provider shall not be liable for indirect damages (loss of revenue, data, reputation, etc.).",
+              "Output produced by artificial intelligence systems may contain errors; the Client is responsible for reviewing it before any use that engages its liability."
+            ]
+          },
+          {
+            "title": "10. Confidentiality",
+            "paragraphs": [
+              "Each party undertakes to keep confidential any information of the other party obtained in the course of the service, for its entire duration and for [2] years thereafter."
+            ]
+          },
+          {
+            "title": "11. Personal data",
+            "paragraphs": [
+              "Where the Provider processes personal data on behalf of the Client, it acts as a processor within the meaning of Article 28 GDPR; the terms are set out in the quote or a dedicated agreement. Processing of the Client's own data is described in the Privacy Policy."
+            ]
+          },
+          {
+            "title": "12. Termination",
+            "paragraphs": [
+              "In the event of a serious breach by either party not remedied within 15 days of written notice, the other party may terminate the order. Work carried out up to termination remains payable and the deposit is retained by the Provider."
+            ]
+          },
+          {
+            "title": "13. Force majeure",
+            "paragraphs": [
+              "Neither party shall be liable for a failure resulting from force majeure within the meaning of article 1218 of the French Civil Code."
+            ]
+          },
+          {
+            "title": "14. Governing law and disputes",
+            "paragraphs": [
+              "These Terms are governed by French law. In the event of a dispute, the parties will seek an amicable solution before any action. Failing that, the courts of Paris shall have exclusive jurisdiction."
+            ]
+          },
+          {
+            "title": "Use of the website",
+            "paragraphs": [
+              "Access to dkgroupdigital.fr is free. The information on it is provided for guidance only and does not constitute a contractual offer. See also the Legal Notice."
+            ]
+          }
+        ]
+      }
+    },
     "notFound": {
       "message": "Oops! Page not found",
       "backHome": "Return to Home"
@@ -195,6 +426,7 @@
         "topicPlaceholder": "What can we help with?",
         "message": "Message",
         "messagePlaceholder": "Tell us about your project...",
+        "privacyNotice": "The information you submit is used only to answer your request. To learn more and exercise your rights, see our",
         "send": "Send Message",
         "sending": "Sending..."
       },

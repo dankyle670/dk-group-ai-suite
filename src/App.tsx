@@ -17,6 +17,9 @@ const Pricing        = lazy(() => import("./pages/Pricing"));
 const DKAgents       = lazy(() => import("./pages/DKAgents"));
 const About          = lazy(() => import("./pages/About"));
 const Contact        = lazy(() => import("./pages/Contact"));
+const MentionsLegales = lazy(() => import("./pages/MentionsLegales"));
+const Privacy        = lazy(() => import("./pages/Privacy"));
+const Terms          = lazy(() => import("./pages/Terms"));
 const NotFound       = lazy(() => import("./pages/NotFound"));
 
 const queryClient = new QueryClient();
@@ -41,6 +44,9 @@ const App = () => (
               <Route path="/dk-agents" element={<DKAgents />} />
               <Route path="/about" element={<About />} />
               <Route path="/contact" element={<Contact />} />
+              <Route path="/mentions-legales" element={<MentionsLegales />} />
+              <Route path="/privacy" element={<Privacy />} />
+              <Route path="/terms" element={<Terms />} />
               <Route path="*" element={<NotFound />} />
             </Routes>
           </Suspense>
